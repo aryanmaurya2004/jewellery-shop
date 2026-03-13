@@ -1,9 +1,16 @@
 import React from 'react'
+import Navbar from './navbar'
+import Hero from './hero'
+import Collection from './pages/collection'
 
-const Home = () => {
+const home = () => {
   return (
-    <div>Home</div>
+    <>
+   <Navbar/>
+   <Hero/>
+   <Collection/>
+    </>
   )
 }
 
-export default Home
+export default home
